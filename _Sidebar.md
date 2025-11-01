@@ -12,7 +12,7 @@ Welcome to the Brighton College GCSE Computer Science Wiki.
     <summary>1️⃣ <strong>1.1 System Architecture</strong></summary>
 
 - [The CPU and Its Components](./1.1-System-Architecture/CPU) 
-- [Von Neumann Architecture](./1.1-System-Architecture/von-neumann-architecture)  
+- [Von Neumann Architecture](https://github.com/MrScottSevenoaks/gsce-computer-science/wiki/1.1-System-Architecture#-von-neumann-architecture)  
 - [Performance and Embedded Systems](./1.1-System-Architecture/Performance)
 
   </details>
