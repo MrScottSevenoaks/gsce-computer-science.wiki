@@ -1,4 +1,4 @@
-# 🧠 GCSE Computer Science — OCR Course
+# 🧠 GCSE OCR Computer Science
 
 Welcome to the **Sevenoaks School GCSE Computer Science Wiki** — your complete guide to mastering the **OCR J277** specification.  
 Here you’ll find lesson notes, coding tutorials, revision materials, and project guidance designed to help you develop both **theoretical knowledge** and **practical programming skills**.
