@@ -73,18 +73,4 @@ The **OCR GCSE Computer Science (J277)** course is divided into **two components
 4. **Plan your answers** — in exams, always *describe*, *explain*, or *justify* clearly.  
 5. **Be curious** — explore real-world computing issues, from AI ethics to cybersecurity.
 
----
-
-## 👨‍🏫 Maintained by
-
-**Matt Scott BSc (Hons), MA, PGCE, OL**  
-*Master i/c Robotics | Director of Digital Strategy*  
-Sevenoaks School, Kent, UK  
-
----
-
-## 🧾 Licence
-
-This wiki is shared under a [Creative Commons Attribution-NonCommercial 4.0 International Licence](https://creativecommons.org/licenses/by-nc/4.0/).  
-You are free to use and adapt the materials for educational purposes.
 
