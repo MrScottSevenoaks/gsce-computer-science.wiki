@@ -13,7 +13,7 @@ Welcome to the Brighton College GCSE Computer Science Wiki.
 
 - [The CPU and Its Components](./1.1-System-Architecture/CPU) 
 - [Von Neumann Architecture](https://github.com/MrScottSevenoaks/gsce-computer-science/wiki/1.1-System-Architecture#-von-neumann-architecture)  
-- [Performance and Embedded Systems](./1.1-System-Architecture/Performance)
+- [Performance and Embedded Systems](https://github.com/MrScottSevenoaks/gsce-computer-science/wiki/1.1-System-Architecture#-factors-affecting-cpu-performance)
 
   </details>
 
