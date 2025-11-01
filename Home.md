@@ -16,44 +16,6 @@ The **OCR GCSE Computer Science (J277)** course is divided into **two components
 | **Programming Project** | *Practical Programming* | Non-exam assessment | Demonstrates your coding ability using Python (design, develop, test, and evaluate a solution). |
 
 ---
-
-## 🧩 Quick Links
-
-### 🖥️ Theory Units
-- [1.1 System Architecture](./1.1-System-Architecture)
-- [1.2 Memory and Storage](./1.2-Memory-and-Storage)
-- [1.3 Computer Networks, Connections and Protocols](./1.3-Networks-and-Protocols)
-- [1.4 Network Security](./1.4-Network-Security)
-- [1.5 Systems Software](./1.5-Systems-Software)
-- [1.6 Ethical, Legal, Cultural, and Environmental Concerns](./1.6-Ethical-Issues)
-
-### 💡 Programming & Algorithms
-- [2.1 Algorithms and Flowcharts](./2.1-Algorithms-and-Flowcharts)
-- [2.2 Programming Techniques (Python)](./2.2-Programming-Techniques)
-- [2.3 Robust Programs](./2.3-Robust-Programs)
-- [2.4 Boolean Logic](./2.4-Boolean-Logic)
-- [2.5 Translators and IDEs](./2.5-Translators-and-IDEs)
-
-### 🧮 Python Practice
-- [Python Fundamentals](./Python-Fundamentals)
-- [Data Structures (Lists, Tuples, Dictionaries)](./Python-Data-Structures)
-- [File Handling](./Python-File-Handling)
-- [Functions & Modular Design](./Python-Functions)
-- [Debugging Challenges](./Python-Debugging)
-- [GCSE Programming Project Guidance](./Programming-Project)
-
----
-
-## 🔍 Revision Resources
-
-- 🗂️ [Knowledge Organisers](./Knowledge-Organisers)
-- 📘 [Glossary of Key Terms](./Glossary)
-- 🧠 [Exam Technique & Command Words](./Exam-Technique)
-- 🎯 [Practice Questions by Topic](./Practice-Questions)
-- 💾 [Past Papers and Mark Schemes (OCR)](https://www.ocr.org.uk/qualifications/gcse/computer-science-j277-from-2020/assessment/)
-
----
-
 ## 🧱 Tools and Platforms
 
 | Tool | Purpose | Link |
